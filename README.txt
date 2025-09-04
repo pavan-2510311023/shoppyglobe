@@ -42,8 +42,7 @@ shoppyglobe/
 ## ⚙️ Installation & Setup
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/shoppyglobe.git
-   cd shoppyglobe
+   git clone https://github.com/pavan-2510311023/shoppyglobe
 
 
 Install dependencies:
